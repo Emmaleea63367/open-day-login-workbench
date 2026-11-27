@@ -1,0 +1,62 @@
+[
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "visitor",
+    "record": {
+      "visitor": "v17",
+      "address": "river@museum.example",
+      "generation": 1,
+      "state": "active"
+    },
+    "cursor": 1
+  },
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "visitor",
+    "record": {
+      "visitor": "v18",
+      "address": "shared@museum.example",
+      "generation": 1,
+      "state": "active"
+    },
+    "cursor": 2
+  },
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "visitor",
+    "record": {
+      "visitor": "v19",
+      "address": "shared@museum.example",
+      "generation": 1,
+      "state": "active"
+    },
+    "cursor": 3
+  },
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "visitor",
+    "record": {
+      "visitor": "v20",
+      "address": "rain@museum.example",
+      "generation": 1,
+      "state": "disabled"
+    },
+    "cursor": 4
+  },
+  {
+    "at": 28,
+    "seen": 28,
+    "kind": "visitor",
+    "record": {
+      "visitor": "v17",
+      "address": "new-river@museum.example",
+      "generation": 2,
+      "state": "active"
+    },
+    "cursor": 5
+  }
+]

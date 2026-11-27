@@ -1,0 +1,42 @@
+[
+  {
+    "at": 10,
+    "seen": 10,
+    "kind": "queued",
+    "record": {
+      "request": "sp9",
+      "challenge": "c1"
+    },
+    "cursor": 1
+  },
+  {
+    "at": 20,
+    "seen": 20,
+    "kind": "unknown",
+    "record": {
+      "request": "sp9",
+      "challenge": "c1"
+    },
+    "cursor": 2
+  },
+  {
+    "at": 16,
+    "seen": 36,
+    "kind": "sent",
+    "record": {
+      "request": "sp9",
+      "challenge": "c1"
+    },
+    "cursor": 3
+  },
+  {
+    "at": 41,
+    "seen": 41,
+    "kind": "cancelled",
+    "record": {
+      "request": "sp10",
+      "challenge": "c2"
+    },
+    "cursor": 4
+  }
+]

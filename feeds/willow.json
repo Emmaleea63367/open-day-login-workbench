@@ -1,0 +1,22 @@
+[
+  {
+    "at": 42,
+    "seen": 42,
+    "kind": "accepted",
+    "record": {
+      "request": "wl4",
+      "challenge": "c2"
+    },
+    "cursor": 1
+  },
+  {
+    "at": 48,
+    "seen": 48,
+    "kind": "delivered-to-relay",
+    "record": {
+      "request": "wl4",
+      "challenge": "c2"
+    },
+    "cursor": 2
+  }
+]

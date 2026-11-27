@@ -1,0 +1,52 @@
+[
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "event",
+    "record": {
+      "programme": "light-17",
+      "seats": 2,
+      "address_send_limit": 2,
+      "programme_send_limit": 8,
+      "window_s": 90,
+      "quiet_from": 45,
+      "quiet_to": 75,
+      "guess_limit": 4
+    },
+    "cursor": 1
+  },
+  {
+    "at": 11,
+    "seen": 11,
+    "kind": "hold",
+    "record": {
+      "programme": "light-17",
+      "booking": "b-17",
+      "visitor": "v17",
+      "expires": 45
+    },
+    "cursor": 2
+  },
+  {
+    "at": 15,
+    "seen": 15,
+    "kind": "confirm",
+    "record": {
+      "programme": "light-17",
+      "booking": "b-21",
+      "visitor": "v21"
+    },
+    "cursor": 3
+  },
+  {
+    "at": 47,
+    "seen": 47,
+    "kind": "release",
+    "record": {
+      "programme": "light-17",
+      "booking": "b-17",
+      "visitor": "v17"
+    },
+    "cursor": 4
+  }
+]
