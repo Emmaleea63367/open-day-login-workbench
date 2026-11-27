@@ -4,7 +4,7 @@
 
 ## 运行
 
-使用 Python 3.11.2 标准库、SQLite 3.40。没有需要下载的 Python 包。资料服务只监听回环地址。它提供来源观测和独立收件箱。
+使用 Python 3.11 标准库、SQLite 3.40。没有需要下载的 Python 包。资料服务默认监听回环地址。它提供来源观测和独立收件箱。
 
 ```sh
 python3 peer.py --port 8765 --store intake.sqlite3
@@ -17,10 +17,19 @@ curl --fail --silent http://127.0.0.1:8765/health
 python3 -m unittest -v
 ```
 
-已有下列运行镜像的机器可以在断网容器中直接运行测试。
+## 容器运行
+
+以下命令从当前目录构建镜像并启动资料服务。镜像固定为 Python 3.11.14，首次构建会取得公开基础镜像。端口仅映射到宿主机的回环地址，收件记录保存在命名卷。
 
 ```sh
-docker run --rm --network none -v "$PWD:/project:ro" -w /project --entrypoint python3 sha256:497fe7fe41414ba3fe7d1b83c3c1d84ed99c5a14c99edc37f8c2877f3eb62df0 -m unittest -v
+docker build -t open-day-login-workbench . && \
+  docker run --rm -p 127.0.0.1:8765:8765 -v open-day-login-workbench-data:/data open-day-login-workbench
+```
+
+服务启动后仍可从宿主机查询上述 `/health` 地址。构建镜像后可以独立运行资料和接口测试。
+
+```sh
+docker run --rm --network none open-day-login-workbench python3 -m unittest -v
 ```
 
 ## 来源协议

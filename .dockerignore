@@ -1,0 +1,7 @@
+**
+!peer.py
+!partners.json
+!feeds/
+!feeds/*.json
+!tests/
+!tests/*.py

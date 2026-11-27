@@ -107,9 +107,9 @@ class PeerHTTP(BaseHTTPRequestHandler):
             self.send_json(202, {"request": request, "intake": "recorded"})
 
 
-def create_server(path, port):
+def create_server(path, port, host="127.0.0.1"):
     start_store(path)
-    server = ThreadingHTTPServer(("127.0.0.1", port), PeerHTTP)
+    server = ThreadingHTTPServer((host, port), PeerHTTP)
     server.database = path
     server.feeds = load_feeds()
     server.inboxes = set(json.loads((ROOT / "partners.json").read_text(encoding="utf-8")))
@@ -118,11 +118,12 @@ def create_server(path, port):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--host", default="127.0.0.1", help="监听地址")
     parser.add_argument("--port", type=int, default=8765, help="本地监听端口")
     parser.add_argument("--store", type=Path, default=Path("intake.sqlite3"), help="本地收件记录")
     args = parser.parse_args()
-    with create_server(args.store, args.port) as server:
-        print(f"本地资料服务 http://127.0.0.1:{server.server_port}", flush=True)
+    with create_server(args.store, args.port, args.host) as server:
+        print(f"本地资料服务 http://{args.host}:{server.server_port}", flush=True)
         try:
             server.serve_forever()
         except KeyboardInterrupt:
