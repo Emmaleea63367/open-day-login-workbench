@@ -1,7 +1,13 @@
 **
+!app.py
 !peer.py
 !partners.json
 !feeds/
 !feeds/*.json
 !tests/
 !tests/*.py
+!identity.py
+!delivery.py
+!programme.py
+!state.py
+!service.py

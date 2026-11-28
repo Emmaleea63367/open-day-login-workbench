@@ -5,5 +5,5 @@ WORKDIR /app
 COPY --chown=10001:10001 . .
 RUN mkdir /data && chown 10001:10001 /data
 USER 10001:10001
-EXPOSE 8765
+EXPOSE 8765 8770
 CMD ["python3", "peer.py", "--host", "0.0.0.0", "--port", "8765", "--store", "/data/intake.sqlite3"]
